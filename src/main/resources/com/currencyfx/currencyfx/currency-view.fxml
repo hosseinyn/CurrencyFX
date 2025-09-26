@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.currencyfx.currencyfx.CurrencyControllers" stylesheets="@styles.css">
+
+    <MenuBar>
+
+        <Menu text="About">
+            <MenuItem text="Credentials" onAction="#showCredentials"/>
+            <MenuItem text="Developer" onAction="#whoIsDeveloper"/>
+        </Menu>
+
+    </MenuBar>
+
+
+    <Label text="Convert your currencies" styleClass="title-label"/>
+
+    <TextField fx:id="sourceCurrency" styleClass="currency-input" text="Source currency... (ex: USD)" />
+
+    <Label text="And fill it" />
+
+    <TextField fx:id="targetCurrency" styleClass="currency-input" text="Target currency... (ex: EUR)" />
+
+    <Button text="Convert" styleClass="green-button" onAction="#onConvertButtonClicked" />
+
+    <Label fx:id="resultLabel" styleClass="result-label" />
+
+    <Label fx:id="help" />
+</VBox>
